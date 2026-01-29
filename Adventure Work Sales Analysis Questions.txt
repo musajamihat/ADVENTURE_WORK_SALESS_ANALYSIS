@@ -1,0 +1,30 @@
+SQL Questions 
+Question 1: What is the highest transaction of each month in 2012 for the product Sport-100 Helmet, Red?
+💡 Tables containing the information are DimProduct, FactResellerSales
+📦 Expected output columns are Month, SalesAmount, OrderDate
+❗️ Do not use max() (or Min()) SQL function
+Question 2: What is the lowest revenue-generating product for each month in 2012 bt Territory?
+💡 Tables containing the information are DimProduct, DimSalesTerritory, FactResellerSales
+📦 Expected output columns are Month, SalesTerritoryCountry, ProductName, SalesAmount
+❗️ SalesTerritoryCountry should be included
+Question 3: Find all the products and their Total Sales Amount by Month of order which does have sales in 2012.
+💡 Tables containing the information are DimProduct, FactResellerSales
+📦  Expected output columns are ProductKey, SalesAmount, OrderMonth
+Question 4: What is customers’ age?
+💡 Table containing the information is DimCustomer
+📦 Expected output columns are MaritalStatus, Gender, AgeBelow35, AgeBetween35and50, AgeAbove50
+❗️ Bucket them by Age Groups: a) Less than 35, b) Between 35 and 50, c) Greater than 50. Segregate the Number of Customers in each age group by Marital Status and Gender.
+
+Question 5: What is 2022 monthly basis Annual Recurring Revenue (ARR) of products named EOR Monthly and EOR Yearly**?**
+At Remote, Monthly Recurring Revenue (MRR) is a measure of all the recurring revenue that was invoiced in our platform over the course of a month. Hence, monthly basis Annual Recurring Revenue (ARR) is calculated as Monthly Recurring Revenue (MRR) * 12.
+For the purpose of this analysis,
+💡 Table containing the information is DimInvoices
+📦 Expected output columns are InvoiceMonth*, MRR_usd, Monthly_ARR_usd*
+❗️ Discounts and other forms of price adjustments should be excluded from the calculation.
+📩 Deliverables
+Before sending your case, please make sure that your submission contains 3 separate files:
+1.	Document with the following sections:
+1.	Database Connection
+2.	Exploratory Analysis with SQL
+3.	SQL Questions Part 1 & 2
+
